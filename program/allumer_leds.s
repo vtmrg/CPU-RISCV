@@ -1,0 +1,3 @@
+.text
+    lui x31, 0xf
+    addi x31,x31, 0xA5 #0xF0A5
