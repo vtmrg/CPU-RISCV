@@ -17,9 +17,31 @@ entity CPU_CND is
 end entity;
 
 architecture RTL of CPU_CND is
+    signal inter_0, inter_1 , extension, inter_2, inter_teste : std_logic := '0';
+    signal z , s : std_logic := '0';
+    signal rs1_33, alu_33, sub_33, zero : unsigned(32 downto 0) := (others => '0');
 
 begin
-    -- a modifier par vos soins
-    slt   <= '0';
-    jcond <= '0';
+    inter_0 <= (not IR(6))and (not IR(12));
+    inter_1 <= (IR(6)) and (not IR(13));
+    extension <= inter_0 or inter_1;
+    
+    
+    rs1_33 <= (rs1(31) & rs1) when extension = '1' else  ('0' & rs1); 
+
+    alu_33 <= (alu_y(31) & alu_y) when extension = '1' else ('0' & alu_y);
+    
+    sub_33 <= rs1_33-alu_33;
+    
+    inter_2 <= sub_33(32) and '1';
+    
+    s <= '1' when inter_2 = '1' else ('0');
+    
+    z <= '1' when sub_33 = zero else ('0');
+    
+    jcond <= ((IR(12) xor z) and ( not IR(14))) or ((IR(12) xor s) and IR(14));
+    
+    slt <= s;
+    
+
 end architecture;

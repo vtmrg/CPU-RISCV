@@ -13,14 +13,14 @@
    </db_ref_list>
    <zoom_setting>
       <ZoomStartTime time="0fs"></ZoomStartTime>
-      <ZoomEndTime time="971000001fs"></ZoomEndTime>
-      <Cursor1Time time="518000000fs"></Cursor1Time>
+      <ZoomEndTime time="992374215fs"></ZoomEndTime>
+      <Cursor1Time time="408000000fs"></Cursor1Time>
    </zoom_setting>
    <column_width_setting>
       <NameColumnWidth column_width="170"></NameColumnWidth>
-      <ValueColumnWidth column_width="135"></ValueColumnWidth>
+      <ValueColumnWidth column_width="131"></ValueColumnWidth>
    </column_width_setting>
-   <WVObjectSize size="37" />
+   <WVObjectSize size="41" />
    <wvobject type="logic" fp_name="/tb_PROC/C_PROC_IO/C_PROC/PC/clk">
       <obj_property name="ElementShortName">clk</obj_property>
       <obj_property name="ObjectShortName">clk</obj_property>
@@ -78,7 +78,6 @@
    <wvobject type="array" fp_name="/tb_PROC/C_PROC_IO/C_PROC/PO/RF_q">
       <obj_property name="ElementShortName">RF_q[0:31][31:0]</obj_property>
       <obj_property name="ObjectShortName">RF_q[0:31][31:0]</obj_property>
-      <obj_property name="isExpanded"></obj_property>
       <wvobject type="array" fp_name="/tb_PROC/C_PROC_IO/C_PROC/PO/RF_q[0]">
          <obj_property name="ElementShortName">[0][31:0]</obj_property>
          <obj_property name="ObjectShortName">[0][31:0]</obj_property>
@@ -96,6 +95,134 @@
          <obj_property name="ObjectShortName">[3][31:0]</obj_property>
          <obj_property name="CustomSignalColor">#0000FF</obj_property>
          <obj_property name="UseCustomSignalColor">true</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_PROC/C_PROC_IO/C_PROC/PO/RF_q[4]">
+         <obj_property name="ElementShortName">[4][31:0]</obj_property>
+         <obj_property name="ObjectShortName">[4][31:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_PROC/C_PROC_IO/C_PROC/PO/RF_q[5]">
+         <obj_property name="ElementShortName">[5][31:0]</obj_property>
+         <obj_property name="ObjectShortName">[5][31:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_PROC/C_PROC_IO/C_PROC/PO/RF_q[6]">
+         <obj_property name="ElementShortName">[6][31:0]</obj_property>
+         <obj_property name="ObjectShortName">[6][31:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_PROC/C_PROC_IO/C_PROC/PO/RF_q[7]">
+         <obj_property name="ElementShortName">[7][31:0]</obj_property>
+         <obj_property name="ObjectShortName">[7][31:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_PROC/C_PROC_IO/C_PROC/PO/RF_q[8]">
+         <obj_property name="ElementShortName">[8][31:0]</obj_property>
+         <obj_property name="ObjectShortName">[8][31:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_PROC/C_PROC_IO/C_PROC/PO/RF_q[9]">
+         <obj_property name="ElementShortName">[9][31:0]</obj_property>
+         <obj_property name="ObjectShortName">[9][31:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_PROC/C_PROC_IO/C_PROC/PO/RF_q[10]">
+         <obj_property name="ElementShortName">[10][31:0]</obj_property>
+         <obj_property name="ObjectShortName">[10][31:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_PROC/C_PROC_IO/C_PROC/PO/RF_q[11]">
+         <obj_property name="ElementShortName">[11][31:0]</obj_property>
+         <obj_property name="ObjectShortName">[11][31:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_PROC/C_PROC_IO/C_PROC/PO/RF_q[12]">
+         <obj_property name="ElementShortName">[12][31:0]</obj_property>
+         <obj_property name="ObjectShortName">[12][31:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_PROC/C_PROC_IO/C_PROC/PO/RF_q[13]">
+         <obj_property name="ElementShortName">[13][31:0]</obj_property>
+         <obj_property name="ObjectShortName">[13][31:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_PROC/C_PROC_IO/C_PROC/PO/RF_q[14]">
+         <obj_property name="ElementShortName">[14][31:0]</obj_property>
+         <obj_property name="ObjectShortName">[14][31:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_PROC/C_PROC_IO/C_PROC/PO/RF_q[15]">
+         <obj_property name="ElementShortName">[15][31:0]</obj_property>
+         <obj_property name="ObjectShortName">[15][31:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_PROC/C_PROC_IO/C_PROC/PO/RF_q[16]">
+         <obj_property name="ElementShortName">[16][31:0]</obj_property>
+         <obj_property name="ObjectShortName">[16][31:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_PROC/C_PROC_IO/C_PROC/PO/RF_q[17]">
+         <obj_property name="ElementShortName">[17][31:0]</obj_property>
+         <obj_property name="ObjectShortName">[17][31:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_PROC/C_PROC_IO/C_PROC/PO/RF_q[18]">
+         <obj_property name="ElementShortName">[18][31:0]</obj_property>
+         <obj_property name="ObjectShortName">[18][31:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_PROC/C_PROC_IO/C_PROC/PO/RF_q[19]">
+         <obj_property name="ElementShortName">[19][31:0]</obj_property>
+         <obj_property name="ObjectShortName">[19][31:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_PROC/C_PROC_IO/C_PROC/PO/RF_q[20]">
+         <obj_property name="ElementShortName">[20][31:0]</obj_property>
+         <obj_property name="ObjectShortName">[20][31:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_PROC/C_PROC_IO/C_PROC/PO/RF_q[21]">
+         <obj_property name="ElementShortName">[21][31:0]</obj_property>
+         <obj_property name="ObjectShortName">[21][31:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_PROC/C_PROC_IO/C_PROC/PO/RF_q[22]">
+         <obj_property name="ElementShortName">[22][31:0]</obj_property>
+         <obj_property name="ObjectShortName">[22][31:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_PROC/C_PROC_IO/C_PROC/PO/RF_q[23]">
+         <obj_property name="ElementShortName">[23][31:0]</obj_property>
+         <obj_property name="ObjectShortName">[23][31:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_PROC/C_PROC_IO/C_PROC/PO/RF_q[24]">
+         <obj_property name="ElementShortName">[24][31:0]</obj_property>
+         <obj_property name="ObjectShortName">[24][31:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_PROC/C_PROC_IO/C_PROC/PO/RF_q[25]">
+         <obj_property name="ElementShortName">[25][31:0]</obj_property>
+         <obj_property name="ObjectShortName">[25][31:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_PROC/C_PROC_IO/C_PROC/PO/RF_q[26]">
+         <obj_property name="ElementShortName">[26][31:0]</obj_property>
+         <obj_property name="ObjectShortName">[26][31:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_PROC/C_PROC_IO/C_PROC/PO/RF_q[27]">
+         <obj_property name="ElementShortName">[27][31:0]</obj_property>
+         <obj_property name="ObjectShortName">[27][31:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_PROC/C_PROC_IO/C_PROC/PO/RF_q[28]">
+         <obj_property name="ElementShortName">[28][31:0]</obj_property>
+         <obj_property name="ObjectShortName">[28][31:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_PROC/C_PROC_IO/C_PROC/PO/RF_q[29]">
+         <obj_property name="ElementShortName">[29][31:0]</obj_property>
+         <obj_property name="ObjectShortName">[29][31:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_PROC/C_PROC_IO/C_PROC/PO/RF_q[30]">
+         <obj_property name="ElementShortName">[30][31:0]</obj_property>
+         <obj_property name="ObjectShortName">[30][31:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_PROC/C_PROC_IO/C_PROC/PO/RF_q[31]">
+         <obj_property name="ElementShortName">[31][31:0]</obj_property>
+         <obj_property name="ObjectShortName">[31][31:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_PROC/C_PROC_IO/C_PROC/PO/RF_q[0]">
+         <obj_property name="ElementShortName">[0][31:0]</obj_property>
+         <obj_property name="ObjectShortName">[0][31:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_PROC/C_PROC_IO/C_PROC/PO/RF_q[1]">
+         <obj_property name="ElementShortName">[1][31:0]</obj_property>
+         <obj_property name="ObjectShortName">[1][31:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_PROC/C_PROC_IO/C_PROC/PO/RF_q[2]">
+         <obj_property name="ElementShortName">[2][31:0]</obj_property>
+         <obj_property name="ObjectShortName">[2][31:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_PROC/C_PROC_IO/C_PROC/PO/RF_q[3]">
+         <obj_property name="ElementShortName">[3][31:0]</obj_property>
+         <obj_property name="ObjectShortName">[3][31:0]</obj_property>
       </wvobject>
       <wvobject type="array" fp_name="/tb_PROC/C_PROC_IO/C_PROC/PO/RF_q[4]">
          <obj_property name="ElementShortName">[4][31:0]</obj_property>
@@ -292,6 +419,7 @@
    <wvobject type="group" fp_name="group20">
       <obj_property name="label">Mémoire</obj_property>
       <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="isExpanded"></obj_property>
       <wvobject type="other" fp_name="/tb_PROC/C_PROC_IO/C_PROC/PO/mem_d_size">
          <obj_property name="ElementShortName">mem_d_size</obj_property>
          <obj_property name="ObjectShortName">mem_d_size</obj_property>
@@ -484,7 +612,6 @@
    <wvobject type="group" fp_name="group94">
       <obj_property name="label">LED</obj_property>
       <obj_property name="DisplayName">label</obj_property>
-      <obj_property name="isExpanded"></obj_property>
       <wvobject type="array" fp_name="/tb_PROC/C_PROC_IO/C_LED/led_q">
          <obj_property name="ElementShortName">led_q[31:0]</obj_property>
          <obj_property name="ObjectShortName">led_q[31:0]</obj_property>
@@ -509,5 +636,23 @@
          <obj_property name="ElementShortName">pout[31:0]</obj_property>
          <obj_property name="ObjectShortName">pout[31:0]</obj_property>
       </wvobject>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_PROC/C_PROC_IO/mem_addr">
+      <obj_property name="ElementShortName">mem_addr[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_addr[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_PROC/C_PROC_IO/mem_datain">
+      <obj_property name="ElementShortName">mem_datain[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_datain[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_PROC/C_PROC_IO/mem_dataout">
+      <obj_property name="ElementShortName">mem_dataout[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_dataout[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="other" fp_name="/tb_PROC/C_PROC_IO/C_PROC/PC/state_q">
+      <obj_property name="ElementShortName">state_q</obj_property>
+      <obj_property name="ObjectShortName">state_q</obj_property>
+      <obj_property name="CustomSignalColor">#FF0080</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
    </wvobject>
 </wave_config>
